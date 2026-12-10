@@ -19,7 +19,7 @@ With kind words: i "dislike" getting called survival.
 
 im unsure if im bigender at the time of writing this. (enby/female)
 
- \  /╲╱\\\
- /  (z^꒳^)\
- \\  / | |\
-   ╲|∆-[[
+ n  /╲╱\\\
+ \  (z^꒳^)\
+ / /# | |\
+ ╲|∆-[ [
