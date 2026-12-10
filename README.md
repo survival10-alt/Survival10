@@ -8,6 +8,8 @@ My gender: enby (maybe bigender, not sure.)
 I'm a non-binary, pansexual, furry femboy :3
 
 I'm a tech nerd, especially with android (...why did my father give me an oppo?)
+I can code (mostly lua) :3
+My computers are running Linux (KDE on my laptop but not really using its features due to me running openbox :p )
 
 I have reactive mutism and social anxiety, meaning i could stop responding with the littlest of pressure :p
 
