@@ -13,7 +13,7 @@ I have reactive mutism and social anxiety, meaning i could stop responding with 
 
 Also, i have depression and suicidal thoughts.
 
-I __**LOVE**__ cats :3
+I _**LOVE**_ cats :3
 
 With kind words: i "dislike" getting called survival.
 
