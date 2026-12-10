@@ -1,8 +1,8 @@
-Hewwo! :3
+Hewwo! :3\
 welcome to my repo :3
 
-My username: Survival10
-My pronouns: They/Them (maybe also she/her, not sure.)
+My username: Survival10\
+My pronouns: They/Them (maybe also she/her, not sure.)\
 My gender: enby (maybe bigender, not sure.)
 
 I'm a non-binary, pansexual, furry femboy :3
@@ -16,6 +16,7 @@ Also, i have depression and suicidal thoughts.
 I _**LOVE**_ cats :3
 
 With kind words: i "dislike" getting called survival.
+
 
 
 Im unsure if im bigender at the time of writing this. (enby/female)
