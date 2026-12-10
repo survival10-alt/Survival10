@@ -21,5 +21,5 @@ im unsure if im bigender at the time of writing this. (enby/female)
 
  \  /╲╱\\\
  /  (z^꒳^)\
- \\  / | |
-   ╲|∆-[[
+ \\  / | |\
+   ╲|∆-[[\
